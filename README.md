@@ -2,8 +2,7 @@
 A four-room house (living room, bedroom, kitchen/dining, bathroom) with switchable furniture designs and colors.
 
 ## Run
-Needs a modern browser and internet (Three.js 0.160.0 and OrbitControls load from jsDelivr).
-In this folder run `python -m http.server 8000`, then open http://localhost:8000.
+Live server on Vs code
 
 ## Controls
 WASD walk, click to capture the mouse and look around (Esc frees it), room buttons jump between rooms. "Orbit view": drag rotates, right-drag pans, wheel zooms.
