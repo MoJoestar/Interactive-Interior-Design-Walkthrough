@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interior Design Walkthrough</title><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script></head>
+<body>
+<div id="dot">+</div><nav><button data-room="door">Front door</button><button data-room="living">Living room</button><button data-room="bedroom">Bedroom</button><button data-room="kitchen">Kitchen</button><button data-room="bathroom">Bathroom</button><button id="viewButton">Orbit view</button></nav>
+<div id="panel" hidden><h2 id="itemName"></h2><p>Design</p><div id="designs"></div><p>Color</p><div id="colors"></div><button id="closeButton">Close</button></div>
+<footer>WASD to walk. Click to capture the mouse, move to look, Esc to free it. Click furniture or lamps. Orbit view: drag rotates, right-drag pans, wheel zooms.</footer>
+<script type="module" src="js/main.js"></script></body></html>
